@@ -133,8 +133,6 @@ generic_chart_server <- function(
   moduleServer(id, function(input, output, session) {
     ns <- session$ns
     
-    INFO("Generic Chart server - START")
-    
     # -------------------------------------------------------------------------
     # i18n handling
     # - Supports static language (lang = "en")
@@ -720,8 +718,6 @@ generic_chart_server <- function(
       downloadLink(ns("dl_html"), i18n("GENERIC_CHART_DOWNLOAD_HTML"))
     )
     })
-    
-    INFO("Generic chart server - END")
     
   })
   
